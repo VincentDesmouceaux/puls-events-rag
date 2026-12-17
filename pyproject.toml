@@ -7,7 +7,7 @@ dependencies = [
     "fastapi>=0.141.1",
     "langchain>=1.4.0",
     "langchain-community==0.4.1",
-    "langchain-mistralai>=1.1.6",
+    "langchain-mistralai>=1.2.1",
     "mistralai>=2.9.4",
     "pandas>=3.0.5",
     "pandas-stubs~=3.0.5",

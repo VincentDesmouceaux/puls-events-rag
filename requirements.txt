@@ -187,7 +187,7 @@ langchain-core==1.6.1
     #   langgraph-prebuilt
     #   langgraph-sdk
     #   ragas
-langchain-mistralai==1.1.6
+langchain-mistralai==1.2.1
     # via puls-events-rag
 langchain-openai==1.6.0
     # via ragas
